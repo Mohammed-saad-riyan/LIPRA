@@ -1,0 +1,7 @@
+livekit-agents[all]~=1.0
+livekit-agents[tavus]~=1.0
+livekit-plugins-deepgram
+livekit-plugins-cartesia
+livekit-plugins-google
+livekit-plugins-silero
+python-dotenv
